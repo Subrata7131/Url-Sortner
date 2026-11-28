@@ -2,18 +2,22 @@ import { A } from "@solidjs/router";
 
 function Mainbutton() {
   return (
-    <div className="flex">
-      <button className="h-18 w-50 border">
-        <A href="/shortlink" className="w-full h-full flex items-center justify-center">
-          <span className="text-2xl tracking-widest cursor-pointer">SortLink</span>
-        </A>
-      </button>
+    <div class="flex items-center justify-center gap-2 sm:gap-4 w-full max-w-md px-2">
+      <A
+        href="/shortlink"
+        activeClass="bg-white/20 border-white"
+        class="flex-1 h-12 sm:h-14 border border-white/30 rounded-xl flex items-center justify-center hover:bg-white/10 transition-colors text-lg sm:text-xl tracking-wider"
+      >
+        ShortLink
+      </A>
 
-      <button className="h-18 w-50 border">
-        <A href="/qrcode" className="w-full h-full flex items-center justify-center">
-          <span className="text-2xl tracking-widest cursor-pointer">QR Code</span>
-        </A>
-      </button>
+      <A
+        href="/qrcode"
+        activeClass="bg-white/20 border-white"
+        class="flex-1 h-12 sm:h-14 border border-white/30 rounded-xl flex items-center justify-center hover:bg-white/10 transition-colors text-lg sm:text-xl tracking-wider"
+      >
+        QR Code
+      </A>
     </div>
   );
 }
